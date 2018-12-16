@@ -1,8 +1,8 @@
 **Meeting Minutes**
 
-[[Meeting 2018 12 04 Project Quality]]
+[[2018 12 04 - Project Quality]]
 
-[[Meeting 2018 12 07 Backend migration]]
+[[2018 12 07 - Backend migration]]
 
-[[Meeting 2018 12 11 Emmisions (x,y,t) visualization]]
+[[2018 12 11 - Emmisions (x,y,t) visualization]]
 
