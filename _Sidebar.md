@@ -1,6 +1,6 @@
 **Meeting Minutes**
 
-[[2018 12 04 - Project Quality]]
+[[2018-12-04: Project Quality]]
 
 [[2018 12 07 - Backend migration]]
 
