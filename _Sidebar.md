@@ -6,7 +6,7 @@
 - [[2018.12.07: Backend migration]]
 - [[2018.12.11: Emissions (x,y,t) visualization]]
 
----
 **Other Stuff**
+---
 
 - [[Debugging in VS Code]]
